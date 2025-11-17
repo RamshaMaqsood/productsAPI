@@ -1,0 +1,24 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Products</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+  <div class="container">
+    <h1 class="heading">Ecommerce</h1>
+    <div class="btns">
+      <button id="all" class="btn" onclick="fetchAPI()">All</button>
+      <button id="beauty" class="btn" onclick="fetchCategories('beauty')">Beauty</button>
+      <button id="fragrances" class="btn" onclick="fetchCategories('fragrances')">Fragrances</button>
+      <button id="furniture" class="btn" onclick="fetchCategories('furniture')">Furniture</button>
+      <button id="groceries" class="btn" onclick="fetchCategories('groceries')">Groceries</button>
+    </div>
+    <div class="products">
+    </div>
+  </div>
+  <script src="script.js"></script>
+</body>
+</html>

@@ -1,0 +1,154 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+  font-family: Arial, sans-serif;
+}
+
+body {
+  background: #f8f9fa;
+  color: #333;
+  padding: 20px;
+}
+
+/* Container */
+.container {
+  max-width: 1200px;
+  margin: auto;
+}
+
+/* Heading */
+.heading {
+  text-align: center;
+  font-size: 2.5rem;
+  margin-bottom: 20px;
+  color: #2c3e50;
+}
+
+/* Buttons */
+.btns {
+  display: flex;
+  justify-content: center;
+  gap: 10px;
+  margin-bottom: 30px;
+}
+
+.btn {
+  padding: 10px 20px;
+  border: none;
+  background: #3498db;
+  color: white;
+  border-radius: 5px;
+  cursor: pointer;
+  transition: background 0.3s;
+}
+
+.btn:hover {
+  background: #2980b9;
+}
+
+/* Products grid */
+.products {
+   display: grid;
+  grid-template-columns: repeat(3, 1fr); /* Always 3 columns */
+  gap: 20px;
+}
+
+/* Product card */
+.product {
+  background: #fff;
+  border-radius: 10px;
+  box-shadow: 0 4px 10px rgba(0,0,0,0.1);
+  overflow: hidden;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  display: flex;
+  flex-direction: column;
+}
+
+.product:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 6px 14px rgba(0,0,0,0.15);
+}
+
+/* Product image */
+.product img {
+  width: 100%;
+  height: 220px;
+  object-fit: cover;
+}
+
+/* Product header */
+.product-header {
+  padding: 15px;
+  border-bottom: 1px solid #eee;
+}
+
+.product-header h3 {
+  font-size: 1.1rem;
+  margin-bottom: 5px;
+  color: #34495e;
+}
+
+.product-header h4 {
+  font-size: 0.9rem;
+  color: #888;
+}
+
+/* Product body */
+.product-body {
+  padding: 15px;
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  justify-content: space-between;
+}
+
+.product-body p {
+  font-size: 0.9rem;
+  color: #555;
+  margin-bottom: 15px;
+}
+
+/* Product price */
+.product-price {
+  display: flex;
+  justify-content: space-between;
+  font-size: 0.9rem;
+}
+
+.product-price h5:first-child {
+  color: #27ae60;
+  font-weight: bold;
+}
+
+.product-price h5:last-child {
+  color: #e74c3c;
+  text-decoration: line-through;
+}
+/* Category row (flex to align text + button) */
+.category-row {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  margin-top: 5px;
+}
+.category-row h4{
+  text-transform: capitalize;
+}
+
+/* Delete button */
+.delete-btn {
+  padding: 4px 10px;
+  border: none;
+  border-radius: 5px;
+  background: #e74c3c;
+  color: #fff;
+  font-size: 0.8rem;
+  cursor: pointer;
+  transition: background 0.3s ease, transform 0.2s ease;
+}
+
+.delete-btn:hover {
+  background: #c0392b;
+  transform: scale(1.05);
+}
